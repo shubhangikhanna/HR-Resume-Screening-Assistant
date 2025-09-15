@@ -1,0 +1,104 @@
+filename,category,reason,timestamp,job_description,ats_score,log_status,human_review_required
+sample_resume.txt,High Match,"John Doe's resume strongly aligns with the job description. He possesses the required programming skills (Python, SQL), machine learning knowledge, data visualization experience, and relevant experience as a Data Scientist.  His experience at XYZ Analytics directly reflects many of the listed responsibilities.  His Master's degree in Data Science further strengthens his candidacy. The only aspect missing is experience with specific cloud platforms other than GCP, which is listed as preferred, not required.",2025-09-12 17:28:29,,,,
+resume_not_relevant.txt,Not Relevant,"Anjali Mehta's resume shows extensive experience and skills in yoga instruction, wellness, and nutrition.  This is completely unrelated to the requirements for a Data Scientist position, which demands significant programming, data analysis, and machine learning expertise.  There is no overlap in skills or experience.",2025-09-12 17:33:18,,,,
+resume_not_relevant.txt,Not Relevant,"Anjali Mehta's resume demonstrates extensive experience and skills in yoga instruction, wellness, and nutrition.  None of these skills or experiences align with the requirements or preferred qualifications for a Data Scientist position. The required programming skills, machine learning knowledge, and database experience are entirely absent.",2025-09-12 17:33:39,,,,
+resume_moderate.txt,Low Match,"While Priya possesses some relevant skills like SQL and basic Python/Pandas experience, her skills and experience are significantly less extensive than what the job description requires.  The job description emphasizes machine learning model building, experience with various data science libraries (beyond basic Pandas), and data visualization beyond basic Excel.  Priya's experience is limited to a data analyst internship and lacks the depth of expertise needed for a Data Scientist role.  Her education background is also less aligned with the preferred Master's degree.",2025-09-12 17:37:09,,,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"The resume demonstrates skills in Python, SQL, and data manipulation, aligning with some requirements of the Data Scientist role.  However, it lacks explicit mention of experience with key machine learning libraries like Scikit-learn or TensorFlow, and the focus is heavily on software development rather than data science.  The projects, while impressive, don't clearly showcase advanced data analysis or model building skills crucial for a Data Scientist position.  The experience in SQL is relevant, but the overall profile leans more toward a software engineer with some data handling capabilities than a dedicated data scientist.",2025-09-14 11:01:50,,,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates relevant skills in Java, Spring Boot, REST APIs, SQL, and databases like MySQL, aligning well with several requirements in the job description. His projects showcase practical application of these skills. However, the job description explicitly asks for 1-2 years of *professional* Java development experience, and while Sachin's resume indicates recent roles, the duration is not explicitly stated as meeting this criteria.  The focus on AI and full-stack development, while impressive, shifts the emphasis away from the core Java developer role specified.  Therefore, it's a moderate match rather than a high match.",2025-09-14 12:04:40,"Job Description: Java Developer (1–2 Years
+ Experience)
+ 
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, effic...",,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates skills and experience relevant to the Java Developer role, particularly his experience with Java, Spring Boot, REST APIs, MySQL, and Git.  His projects showcase full-stack capabilities and AI integration. However, his professional experience is limited to short internships, and while he lists relevant skills, the depth of his experience in areas like JSP and Servlets isn't explicitly shown.  The job description requests 1-2 years of *professional* experience, and his experience falls short of that timeframe.  His strong technical skills and projects make it a moderate match, but the lack of substantial professional experience lowers the ranking.",2025-09-14 12:05:11,"Job Description: Java Developer (1–2 Years
+ Experience)
+ 
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, effic...",,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates skills and experience relevant to the Java Developer role, particularly in backend technologies like Spring Boot and REST APIs, and database experience with MySQL.  His projects showcase full-stack capabilities and AI application development. However, the job description specifically requires 1-2 years of *professional* Java development experience, and Sachin's experience appears to be less than a year in a full-time role (internship converted to full-time).  His strong skills and projects mitigate this, but the lack of clearly stated professional experience in the required timeframe puts it in the moderate match category.",2025-09-14 12:09:13,"Job Description: Java Developer (1–2 Years
+ Experience)
+ 
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, effic...",,,
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  His experience with Java, Spring Boot, REST APIs, MySQL, and Git directly addresses the required skills.  The projects showcased, particularly the AI Trip Planner, highlight his abilities in backend development and relevant technologies. While lacking explicit mention of Servlets and JSP (which could bump the score higher), his overall skillset and project experience strongly suggest proficiency in these areas given his full-stack development experience. The duration of his experience (though short) is also within the specified range.  The additional skills in AWS and various other technologies are a plus.  The only potential weakness is a lack of explicit mention of experience in Agile/Scrum, but this is minor given the overall strong match.",2025-09-15 07:32:41,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates a strong foundation in several relevant technologies, including Java, Spring Boot, REST APIs, and SQL.  His projects showcase practical application of these skills. However, his experience is primarily in internships and his current role is very recent (September 2024 - Present). The job description explicitly requires 1-2 years of *professional* Java development experience. While his skills are largely a match, the limited professional experience lowers the score.  The resume also highlights AI and full-stack development more prominently than strictly Java backend development, as requested in the job description.  A few more months of experience at Optimum Research Solutions would likely push this into a ""High Match"" category.",2025-09-15 07:34:21,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",75.0,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates a strong foundation in many relevant technologies (Java, Spring Boot, REST APIs, SQL, MySQL,  AWS) and showcases several projects that align with the job description's requirements.  His experience, while brief, shows practical application of these skills.  However, the resume lacks explicit mention of JSP and Servlets, which are specifically requested.  The emphasis on AI and full-stack development, while impressive, might slightly overshadow the core Java developer focus of the job description. The short duration of his current role also slightly weakens the application.  Overall, the skills and experience presented are highly relevant, but some crucial keywords are missing and the level of experience is at the lower bound of the requirement.",2025-09-15 07:35:09,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",75.0,,
+SACHIN GORA Updated CV.pdf,High Match,"The resume demonstrates a strong alignment with the job description.  The candidate possesses the required Java skills (including Spring Boot and REST APIs), database experience (MySQL), and version control (Git) experience.  The projects showcase relevant skills and experience. While lacking explicit mention of Servlets and JSP (although implied by Spring Boot use), and the experience is slightly less than ideal (currently less than a year in the described role), the overall skills and project portfolio strongly suggest a good fit, hence the high score.  The additional skills in AWS and other areas are positive additions.",2025-09-15 07:35:11,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",75.0,,
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  His experience in Java, Spring Boot, REST APIs, MySQL, and Git directly addresses the required skills. The projects showcase practical application of these technologies. While lacking explicit mention of Servlets and JSP (which could be clarified in an interview), the full-stack development experience and the AI Trip Planner project (using Spring Boot) strongly suggest familiarity.  His experience is slightly beyond the 1-2 years requested, but this is a positive indicator. The additional skills in AWS and various databases are also beneficial.  The only minor drawbacks are the lack of explicit mention of JUnit/TestNG and a slightly less-than-ideal formatting for ATS parsing, although the information is present.",2025-09-15 07:35:13,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,,
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  His experience includes Java, Spring Boot, REST APIs, MySQL, and Git – all key requirements. While he doesn't explicitly mention Servlets or JSP, his full-stack development experience strongly suggests familiarity. His projects showcase practical application of these skills.  The only minor weakness is the lack of explicitly stated experience with JDBC, although his database experience suggests this is likely implicitly covered.  His experience exceeds the required 1-2 years, further bolstering his candidacy.  The additional skills in AI and cloud technologies are a plus.",2025-09-15 08:05:54,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,Pending Human Review,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates a strong foundation in programming and relevant technologies.  His experience with Java, Spring Boot, REST APIs, and databases like MySQL aligns well with the job description.  The projects showcase his skills in building web applications. However, the resume lacks explicit mention of Servlets and JSP, which are specifically required. Additionally, while he lists experience with AWS, the job description only mentions it as a preferred skill, so it doesn't heavily boost the score. His experience is also slightly short of the ideal 1-2 years, given his current role started only in September 2024.  The breadth of his skills, including AI and Python, may be seen as both positive (demonstrating versatility) and slightly negative (indicating potentially less focused Java expertise) by the ATS.",2025-09-15 08:19:16,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",75.0,,
+SACHIN GORA Updated CV.pdf,Moderate Match,"Sachin's resume demonstrates a strong foundation in several relevant technologies, including Java, Spring Boot, REST APIs, and SQL.  His projects showcase practical application of these skills. However, the resume lacks explicit mention of JSP and Servlets (although Spring Boot often implies familiarity), and his experience is primarily internship-based, falling slightly short of the 1-2 years of professional experience requested in the job description. The inclusion of AI and other technologies, while impressive, might slightly detract from the focus on core Java development requested in the job description.  The projects are well-described but could benefit from quantifiable achievements (e.g., ""Improved application performance by 15%"").",2025-09-15 08:28:57,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",75.0,,False
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  He possesses the required Java skills (including Spring Boot and REST APIs), database experience (MySQL), and version control knowledge (Git). His projects showcase relevant full-stack development experience, and his internships provide evidence of practical experience in the field. The additional skills in AWS and his numerous certifications further enhance his candidacy. While he lacks explicit mention of Servlets and JSP in his skills section, his projects and experience strongly suggest familiarity.  His experience is slightly less than the preferred 1-2 years, but the resume heavily compensates with strong project portfolio, relevant skills, and additional certifications.",2025-09-15 08:41:51,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,,False
+Resume-Deepak_Gupta.pdf,Low Match,"While the resume lists Java among the programming languages, the experience section heavily emphasizes front-end development (React.js) and lacks sufficient demonstrable experience with back-end Java technologies specifically required by the job description (JSP, Servlets, Spring/Spring Boot, JDBC, SQL).  The internships are short-term, and the projects don't detail Java usage.  The candidate possesses some relevant skills, but the overall alignment with the requirements of a Java Developer role with 1-2 years experience is weak.",2025-09-15 11:26:54,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",45.0,,True
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  His experience includes Java, Spring Boot, REST APIs, MySQL, and Git – all key requirements.  The projects highlight relevant skills and technologies. While he lacks explicit mention of Servlets and JSP in his experience descriptions, his overall proficiency in Java and Spring Boot strongly suggests familiarity. His experience, though short, directly addresses the 1-2 years experience requirement. The additional skills in AWS and various databases further enhance his candidacy.  The only slight weakness is the lack of explicit mention of  JDBC in his skills or experience sections.",2025-09-15 11:26:56,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,,False
+Resume-Deepak_Gupta.pdf,Low Match,"While the resume lists Java among the programming languages, the experience section heavily emphasizes front-end development (React.js) and lacks sufficient detail on Java-based projects or experience using the technologies specified in the job description (JSP, Servlets, Spring/Spring Boot, JDBC, MySQL/PostgreSQL).  The internships are short-term, and the descriptions are generic, lacking quantifiable achievements.  The candidate's skill set leans more towards front-end web development than the Java backend focus required for the position.  The lack of specific examples related to the required backend skills significantly lowers the score.",2025-09-15 12:32:53,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",45.0,,True
+Resume-Deepak_Gupta.pdf,Low Match,"While the resume lists Java as a skill and mentions a Java Programming certification,  the experience section heavily emphasizes front-end development (React.js) and lacks demonstrable experience with the back-end Java technologies specifically required in the job description (JSP, Servlets, Spring/Spring Boot, JDBC, MySQL/PostgreSQL). The internship experiences are also very brief, and the descriptions lack quantifiable achievements.  The resume shows a broader skillset than what the job requires, making it a low match. The lack of relevant experience in the timeframe specified in the job description also contributes to the low score.",2025-09-15 14:30:05,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",45.0,,True
+Resume-Deepak_Gupta.pdf,Low Match,"While the resume lists Java among the programming languages, the significant emphasis is on front-end technologies (React, Angular, Vue.js) and the experience is primarily in internships focused on React.js development.  The resume lacks demonstrable experience with backend Java technologies like JSP, Servlets, Spring/Spring Boot, JDBC, or significant database interaction (MySQL/PostgreSQL) as required by the job description. The experience level (internships) also falls short of the 1-2 years of professional experience requested.  The listed certifications, while helpful, don't directly address the core backend Java requirements.",2025-09-15 16:12:21,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",45.0,,True
+SACHIN GORA Updated CV.pdf,High Match,"Sachin's resume demonstrates a strong alignment with the job description.  His experience includes Java, Spring Boot, REST APIs, MySQL, and Git – all key requirements.  The projects showcased further highlight his proficiency in these areas. While he lacks explicit mention of Servlets and JSP in his experience descriptions, his skillset listing includes them, and the overall profile strongly suggests competence. The internship experience adds weight to the application given the 1-2 years experience requirement.  His additional skills in AWS and AI are beneficial but not crucial for this specific role. The only minor weakness is the lack of explicit mention of JDBC in his skills or experience.",2025-09-15 16:12:24,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",85.0,,False
+Resume-Deepak_Gupta.pdf,Low Match,"While the resume lists Java among the programming languages, the experience section heavily emphasizes front-end development (React.js) and lacks substantial detail on Java-based projects or experience with backend technologies like Spring or Servlets specified in the job description.  The internships are short-term, and the project descriptions, while showcasing skills, don't explicitly highlight the use of Java or other backend technologies required for the Java Developer role.  The lack of experience with relational databases (MySQL/PostgreSQL) also lowers the score. The candidate possesses some relevant skills, but the overall experience and demonstrated expertise in Java are insufficient for a 1-2 years experience role.",2025-09-15 16:43:49,"Job Description: Java Developer (1–2 Years
+ Experience)
+Responsibilities
+- Develop, test, and maintain Java-based applications.
+- Write clean, efficie...",45,,True

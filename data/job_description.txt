@@ -1,0 +1,22 @@
+Job Title: Data Scientist
+
+Responsibilities:
+- Collect, clean, and analyze large datasets from multiple sources.
+- Build, train, and deploy machine learning models for business insights.
+- Conduct exploratory data analysis and generate visualizations.
+- Collaborate with cross-functional teams including product, engineering, and business stakeholders.
+- Communicate findings and recommendations to non-technical audiences.
+
+Required Skills & Experience:
+- Strong programming skills in Python or R.
+- Experience with SQL and working with relational databases.
+- Knowledge of machine learning algorithms and statistical techniques.
+- Hands-on experience with libraries such as Pandas, NumPy, Scikit-learn, or TensorFlow.
+- Familiarity with data visualization tools (Matplotlib, Seaborn, Tableau, or Power BI).
+- Strong problem-solving and analytical skills.
+- Excellent written and verbal communication skills.
+
+Preferred:
+- Master’s degree in Computer Science, Data Science, Statistics, or related field.
+- Experience working with cloud platforms (AWS, GCP, or Azure).
+- Previous industry experience as a data analyst or data scientist.

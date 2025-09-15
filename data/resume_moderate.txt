@@ -1,0 +1,20 @@
+Name: Priya Sharma
+Email: priya.sharma@email.com
+
+Summary:
+Junior Data Analyst with 1 year of experience in analyzing datasets and building simple dashboards. Skilled in Excel and SQL, with growing knowledge in Python.
+
+Skills:
+- SQL (basic queries, joins)
+- Microsoft Excel (pivot tables, charts)
+- Python (basic Pandas)
+- Data Visualization (Excel, limited Tableau)
+
+Experience:
+Data Analyst Intern | Analytics Hub | 2023
+- Assisted in cleaning and validating survey datasets.
+- Created Excel dashboards for weekly reporting.
+- Learned basics of Python for data manipulation.
+
+Education:
+B.Sc. Mathematics, Delhi University, 2022

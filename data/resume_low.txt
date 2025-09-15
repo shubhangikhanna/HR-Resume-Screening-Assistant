@@ -1,0 +1,16 @@
+Name: Rajesh Kumar
+Email: rajesh.kumar@email.com
+
+Summary:
+Fresher with interest in IT and basic knowledge of programming. No formal work experience.
+
+Skills:
+- Basic Python
+- HTML, CSS
+- MS Office
+
+Experience:
+None (Academic projects only)
+
+Education:
+B.Sc. Computer Applications, 2023

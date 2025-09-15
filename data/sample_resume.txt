@@ -1,0 +1,22 @@
+Name: John Doe
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+
+Summary:
+Data scientist with 3+ years of experience in building machine learning models, analyzing business data, and developing predictive solutions. Skilled in Python, SQL, and data visualization.
+
+Skills:
+- Python (Pandas, NumPy, Scikit-learn)
+- SQL and relational databases
+- Machine Learning algorithms (classification, regression, clustering)
+- Data Visualization (Matplotlib, Seaborn, Tableau)
+- Cloud: Google Cloud Platform
+
+Experience:
+Data Scientist | XYZ Analytics | 2021–Present
+- Built predictive models to forecast sales trends with 85% accuracy.
+- Automated ETL pipelines reducing manual work by 30%.
+- Designed dashboards for senior management to track KPIs.
+
+Education:
+M.Sc. Data Science, University of California, 2020
